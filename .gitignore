@@ -1,0 +1,33 @@
+# Secrets - NEVER commit
+.env
+.env.local
+*.key
+*.token
+
+# Built scripts (generated from templates with .env values)
+scripts/build/
+*.built.sh
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# Node
+node_modules/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs
+*.log
+logs/
